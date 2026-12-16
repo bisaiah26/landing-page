@@ -8,6 +8,7 @@ body {
     display: flex;
     flex-direction: column;
     height: 100vh;
+
 }
 
 .logo {
@@ -18,6 +19,7 @@ body {
 .header {
     display: flex;
     justify-content: space-between;
+    align-items: center;
 }
 
 ul {
@@ -29,6 +31,7 @@ a {
     text-decoration: none;
     color: #E5E7EB;
     font-size: 18px;
+    padding: 5px;
 }
 
 .content {
@@ -38,7 +41,8 @@ a {
 }
 
 .header,
-.footer {
+.footer,
+.hero {
     background-color: #1F2937;
 }
 
@@ -53,4 +57,13 @@ a {
     color: #1F2937;
     font-weight: 300;
     font-style: italic;
+}
+
+.hero {
+    display: flex;
+    color:#F9FAF8
+}
+
+.subtext {
+    color: #E5E7EB;
 }
