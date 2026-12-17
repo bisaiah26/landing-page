@@ -8,18 +8,21 @@ body {
     display: flex;
     flex-direction: column;
     height: 100vh;
-
+    margin: 0px;
 }
 
 .logo {
     font-size: 24px;
-    color:#F9FAF8
+    color:#F9FAF8;
+    font-weight: bold;
 }
 
 .header {
     display: flex;
     justify-content: space-between;
     align-items: center;
+    padding-left: 200px;
+    padding-right: 200px;
 }
 
 ul {
@@ -31,7 +34,7 @@ a {
     text-decoration: none;
     color: #E5E7EB;
     font-size: 18px;
-    padding: 5px;
+    padding: 10px;
 }
 
 .content {
@@ -47,7 +50,7 @@ a {
 }
 
 .button,
-.call {
+.toaction {
     background-color: #3882F6;
 }
 
@@ -57,13 +60,52 @@ a {
     color: #1F2937;
     font-weight: 300;
     font-style: italic;
+    flex-grow: 1;
 }
 
 .hero {
     display: flex;
-    color:#F9FAF8
+    color:#F9FAF8;
+    flex-grow: 1;
 }
 
 .subtext {
     color: #E5E7EB;
+}
+
+.info {
+    display: flex;
+    flex-grow: 1;
+}
+
+.call {
+    display: flex;
+    flex-grow: 1;
+    justify-content: center;
+    align-items: center;
+}
+
+.footer {
+    color: #E5E7EB;
+}
+
+.toaction {
+    color:#F9FAF8;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 30px;
+    padding-bottom: 30px;
+    padding-left: 90px;
+    padding-right: 90px;
+    flex-basis: 800px;
+}
+
+.cleft {
+    display: flex;
+    flex-direction: column;
+}
+
+h3 {
+    margin-bottom: 0px;
 }
