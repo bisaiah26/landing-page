@@ -3,12 +3,15 @@
     src: url(roboto.ttf);
 }
 
-body {
+html, body {
     font-family: Roboto;
     display: flex;
     flex-direction: column;
-    height: 100vh;
+    min-height: 100vh;
     margin: 0px;
+    padding: 0px;
+    overflow-x: hidden;
+    overflow-y: auto;
 }
 
 .logo {
@@ -67,6 +70,8 @@ a {
     display: flex;
     color:#F9FAF8;
     flex-grow: 1;
+    justify-content: center;
+    align-items: center;
 }
 
 .subtext {
@@ -76,6 +81,9 @@ a {
 .info {
     display: flex;
     flex-grow: 1;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
 }
 
 .call {
@@ -151,4 +159,42 @@ h2 {
     color: #1F2937;
     font-weight: 300;
     font-style: italic;
+}
+
+.cards {
+    display: flex;
+    font-size: 17px;
+    padding-bottom: 30px;
+}
+
+.box {
+    border:#3882F6 solid 5px;
+    width: 150px;
+    height: 150px;
+    border-radius: 10px;
+}
+
+.card {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 160px;
+    padding-left: 30px;
+    padding-right: 30px;
+}
+
+.heading {
+    font-size: 36px;
+    color: #1F2937;
+    font-weight: 900;
+    padding-top: 10px;
+    padding-bottom: 40px;
+}
+
+.text {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
 }
