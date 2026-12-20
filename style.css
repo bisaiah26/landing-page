@@ -64,6 +64,8 @@ a {
     justify-content: center;
     background-color: #E5E7EB;
     flex-grow: 1;
+    padding-top: 100px;
+    padding-bottom: 100px;
 }
 
 .hero {
@@ -72,10 +74,13 @@ a {
     flex-grow: 1;
     justify-content: center;
     align-items: center;
+    padding-top: 100px;
+    padding-bottom: 150px;
 }
 
 .subtext {
     color: #E5E7EB;
+    margin-top: 15px;
 }
 
 .info {
@@ -84,6 +89,8 @@ a {
     flex-direction: column;
     justify-content: center;
     align-items: center;
+    padding-bottom: 80px;
+    padding-top: 40px;
 }
 
 .call {
@@ -91,6 +98,8 @@ a {
     flex-grow: 1;
     justify-content: center;
     align-items: center;
+    padding-top: 80px;
+    padding-bottom: 80px;
 }
 
 .footer {
@@ -197,4 +206,38 @@ h2 {
     justify-content: center;
     align-items: center;
     text-align: center;
+}
+
+.left {
+    display: flex;
+    flex-direction: column;
+    width: 450px;
+    padding-right: 40px;
+}
+
+.right {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 500px;
+    height: 200px;
+    background-color: rgb(109, 116, 125);
+}
+
+.head {
+    display: flex;
+    font-weight: bold;
+    padding-top: 7px;
+    padding-bottom: 7px;
+    padding-left: 40px;
+    padding-right: 40px;
+    margin-top: 15px;
+    flex-grow: 0;
+    width: fit-content;
+}
+
+.heromain {
+    font-size: 48px;
+    color: #F9FAF8;
+    font-weight: 900;
 }
